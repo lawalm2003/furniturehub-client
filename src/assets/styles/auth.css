@@ -1,0 +1,81 @@
+*{
+    font-family: 'Poppins';
+}
+.auth_background{
+    background-image: url('../images/h1_hero.png.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.form_container{
+    width: 600px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.form_container form div{
+    display: block;
+}
+
+.form_container h1{
+    color: #222;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.form_container p{
+    color: #646D77;
+    font-size: 14px;
+    line-height: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.form_input label{
+    display: block;
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #140C40;
+    text-transform: capitalize;
+    font-weight: 500;
+    text-align: left;
+}
+
+.form_input input{
+    border: 1px solid #C9C9C9;
+    width: 100%;
+    height: 50px;
+    margin-bottom: 20px;
+    padding: 0 25px;
+    color: #000;
+    outline: 0;
+}
+
+.form_input input::placeholder{
+    font-size: 0.8rem;
+}
+
+.submit div input{
+    background: #FD8F5F;
+    height: 60px;
+    padding: 10px 43px;
+    border: 0;
+    color: #fff;
+    text-transform: capitalize;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 0px;
+}
+
+.submit div p{
+    text-align: left;
+}
+
+.link{
+    text-decoration: none;
+    color: #FD8F5F;
+}

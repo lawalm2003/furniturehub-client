@@ -1,0 +1,114 @@
+*{
+    font-size: 'Poppins';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cartProductImg {
+    overflow: hidden;
+    position: relative;
+}
+
+.cartProductImg img {
+    width: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.cartProductInfo h3{
+    font-size: 1.1em;
+    color: #FD8F5F;
+}
+
+.category{
+    color: #222;
+}
+
+.category span{
+    color: #999;
+    margin-right: 10px;
+}
+
+.count{
+    color: #999;
+}
+
+.count span{
+    color: #ff0000;
+}
+
+.cartProductPrice p{
+    font-size: 1.23em;
+    font-weight: 600;
+    text-align: right;
+}
+
+.cart_remove_btn{
+    font-weight: 500;
+    padding: 5px 10px;
+    color: #FD8F5F;
+    border: 0px solid #FD8F5F;
+    border-radius: 10px;
+    outline: 0;
+    background-color: transparent;
+    margin-top: 10px;
+    transition: 0.4s ease;
+}
+
+.cart_remove_btn:hover {
+    color: #fff;
+    background-color: #FD8F5F;
+}
+
+.cart_remove_btn:hover i{
+    color: #fff;
+}
+
+.cart_remove_btn i{
+    color: #FD8F5F;
+}
+
+.cart_product_qty button{
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #FD8F5F;
+
+}
+
+.cart_product_qty button i {
+    color: #fff;
+}
+
+
+.cart_product_qty p{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+}
+
+.cart_product_qty{
+    color: #999;
+}
+
+.cart_product_qty span{
+    color: #222;
+}
+
+.cart_summary{
+    text-transform: uppercase;
+    border-bottom: 1px solid #999;
+}
+
+.price {
+    font-weight: 700;
+}
+.delivery_fee {
+    border-bottom: 1px solid #999;
+}
+
+.sub_total p{
+    font-size: 20px;
+}

@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.shopNav ul li{
+    list-style: none;
+}
+
+.underline-link {
+    text-decoration: underline; /* Standard underline */
+    text-underline-offset: 5px; /* Adds space between text and underline */
+    text-decoration-thickness: 1px; /* Makes the underline thicker */
+    color: #333;
+    transition: text-decoration-color 0.3s ease; /* Smooth color transition */
+    text-decoration-color: transparent; /* Hide underline initially */
+}
+  
+.underline-link:hover {
+    text-decoration-color: #333; /* Show underline on hover */
+}
+
+.underline-link:focus {
+    text-decoration-color: #333; /* Show underline on hover */
+}
+
+.shop_search{
+    border-bottom: 1px solid #333;
+}
+
+.shop_search input{
+    border: none;
+    outline: none;
+}
+
+.shop_search i{
+    padding-top: 13px;
+}
+
+.shopnav_btn{
+    border: 0;
+    outline: 0;
+    background-color: transparent;
+}

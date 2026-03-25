@@ -1,0 +1,64 @@
+*{
+    font-family: 'Poppins';
+    color: #555;
+}
+.detail_img img{
+    width: 75%;
+}
+
+.details_text h1{
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.details_text h2{
+    font-size: 24px;
+    font-weight: bold;
+    color: #FD8F5F;
+    margin-bottom: 15px
+}
+
+.category span{
+    color: #FD8F5F;
+}
+
+.divider{
+    height: 1px;
+    width: 100%;
+    background-color: #d0cece;
+}
+
+.product_qty{
+    border: 1px solid #999;
+    width: 140px;
+    border-radius: 100px;
+    justify-content: space-between;
+}
+.product_qty button{
+    width: 33.3%;
+    border: 0;
+    outline: 0;
+    background-color: transparent;
+}
+
+.product_qty button i{
+    color: #222;
+}
+
+.product_qty p{
+    height: 100%;
+    width: 33.3%;
+    text-align: center;
+    margin-top:15px;
+    padding: 0;
+}
+
+.addtocart{
+    background-color: #FD8F5F;
+    color: #fff;
+    border: 0;
+    outline: 0;
+    padding: 14px 40px;
+    margin-top: 30px;
+}
